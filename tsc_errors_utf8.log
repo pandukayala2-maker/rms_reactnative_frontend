@@ -1,0 +1,96 @@
+﻿app/(panel)/_layout.tsx(121,37): error TS2322: Type 'false | { position: "absolute"; top: number; left: number; width: number; height: "auto"; maxHeight: "80%"; shadowColor: string; shadowOffset: { width: number; height: number; }; shadowOpacity: number; shadowRadius: number; elevation: number; }' is not assignable to type 'ViewStyle'.
+  Type 'false' has no properties in common with type 'ViewStyle'.
+app/(panel)/_layout.tsx(144,24): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ dashboard: any; branch: any; storage_location: any; tables: any; passcode: any; role_management: any; subscription: any; payment_method: any; companies: any; manage_employee: any; department: any; ... 17 more ...; combo_offers: any; }'.
+  No index signature with a parameter of type 'string' was found on type '{ dashboard: any; branch: any; storage_location: any; tables: any; passcode: any; role_management: any; subscription: any; payment_method: any; companies: any; manage_employee: any; department: any; ... 17 more ...; combo_offers: any; }'.
+app/(panel)/_layout.tsx(145,40): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ dashboard: any; branch: any; storage_location: any; tables: any; passcode: any; role_management: any; subscription: any; payment_method: any; companies: any; manage_employee: any; department: any; ... 17 more ...; combo_offers: any; }'.
+  No index signature with a parameter of type 'string' was found on type '{ dashboard: any; branch: any; storage_location: any; tables: any; passcode: any; role_management: any; subscription: any; payment_method: any; companies: any; manage_employee: any; department: any; ... 17 more ...; combo_offers: any; }'.
+app/(panel)/dashboard.tsx(14,11): error TS2339: Property 'admin' does not exist on type 'never'.
+app/(panel)/dashboard.tsx(15,11): error TS2339: Property 'employee' does not exist on type 'never'.
+app/(panel)/dashboard.tsx(16,11): error TS2339: Property 'email' does not exist on type 'never'.
+app/(panel)/index.tsx(195,24): error TS7053: Element implicitly has an 'any' type because expression of type 'string | string[]' can't be used to index type '{ category: { title: string; endpoint: string; actionLabel: string; columns: ({ key: string; label: string; type?: undefined; } | { key: string; label: string; type: string; })[]; }; menu: { title: string; endpoint: string; actionLabel: string; columns: ({ ...; } | { ...; })[]; }; ... 8 more ...; payment_method: { ....'.
+  No index signature with a parameter of type 'string' was found on type '{ category: { title: string; endpoint: string; actionLabel: string; columns: ({ key: string; label: string; type?: undefined; } | { key: string; label: string; type: string; })[]; }; menu: { title: string; endpoint: string; actionLabel: string; columns: ({ ...; } | { ...; })[]; }; ... 8 more ...; payment_method: { ....'.
+app/(panel)/index.tsx(195,34): error TS2538: Type 'string[]' cannot be used as an index type.
+app/(panel)/index.tsx(207,8): error TS2739: Type '{ moduleCode: string | string[]; moduleConfig: any; emptyFormTemplate: any; }' is missing the following properties from type '{ moduleConfig: any; moduleCode: any; emptyFormTemplate: any; formatPayload: any; mapRowToForm: any; }': formatPayload, mapRowToForm
+app/(panel)/index.tsx(210,28): error TS7053: Element implicitly has an 'any' type because expression of type 'string | string[]' can't be used to index type '{ branch: { name: string; code: string; phone: string; isHead: boolean; }; department: { name: string; code: string; status: boolean; }; designation: { name: string; code: string; status: boolean; }; shift: { ...; }; ... 5 more ...; payment_method: { ...; }; }'.
+  No index signature with a parameter of type 'string' was found on type '{ branch: { name: string; code: string; phone: string; isHead: boolean; }; department: { name: string; code: string; status: boolean; }; designation: { name: string; code: string; status: boolean; }; shift: { ...; }; ... 5 more ...; payment_method: { ...; }; }'.
+app/(panel)/index.tsx(210,40): error TS2538: Type 'string[]' cannot be used as an index type.
+app/index.tsx(6,35): error TS7006: Parameter 'authRole' implicitly has an 'any' type.
+app/index.tsx(6,45): error TS7006: Parameter 'subscriptionActive' implicitly has an 'any' type.
+app/login.tsx(37,26): error TS2349: This expression is not callable.
+  Type 'never' has no call signatures.
+app/modules.tsx(38,33): error TS2339: Property 'roles' does not exist on type 'never'.
+app/modules.tsx(40,13): error TS7006: Parameter 'moduleItem' implicitly has an 'any' type.
+app/modules.tsx(44,22): error TS7006: Parameter 'moduleKey' implicitly has an 'any' type.
+app/modules.tsx(49,23): error TS7006: Parameter 'moduleKey' implicitly has an 'any' type.
+app/modules.tsx(59,70): error TS18048: 'mod' is possibly 'undefined'.
+src/components/ui/GenericModuleViewer.tsx(24,19): error TS7006: Parameter 'source' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(24,27): error TS7006: Parameter 'path' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(27,34): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(27,39): error TS7006: Parameter 'key' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(31,3): error TS7031: Binding element 'moduleConfig' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(32,3): error TS7031: Binding element 'moduleCode' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(33,3): error TS7031: Binding element 'emptyFormTemplate' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(34,3): error TS7031: Binding element 'formatPayload' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(35,3): error TS7031: Binding element 'mapRowToForm' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(64,21): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(64,53): error TS2339: Property 'message' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(88,26): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(113,18): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(113,50): error TS2339: Property 'message' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(118,31): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(124,18): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(124,50): error TS2339: Property 'message' does not exist on type '{}'.
+src/components/ui/GenericModuleViewer.tsx(128,25): error TS7031: Binding element 'item' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(128,31): error TS7031: Binding element 'index' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(144,27): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(144,82): error TS7006: Parameter 'col' implicitly has an 'any' type.
+src/components/ui/GenericModuleViewer.tsx(178,12): error TS2322: Type '{ title: any; icon: Element; onPress: () => void; colors: [string, string]; style: { minWidth: number; }; }' is not assignable to type 'IntrinsicAttributes & GlassButtonProps'.
+  Property 'icon' does not exist on type 'IntrinsicAttributes & GlassButtonProps'.
+src/components/ui/GenericModuleViewer.tsx(245,60): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(113,19): error TS7006: Parameter 'source' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(113,27): error TS7006: Parameter 'path' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(116,34): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(116,39): error TS7006: Parameter 'key' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(119,33): error TS7031: Binding element 'moduleCode' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(120,24): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ sales_summary_report: { title: string; subtitle: string; endpoint: string; mode: string; }; sale_report: { title: string; subtitle: string; endpoint: string; mode: string; columns: ({ key: string; label: string; type: string; } | { ...; })[]; }; ... 8 more ...; ledger: { ...; }; }'.
+src/components/ui/ReportsViewer.tsx(136,53): error TS2339: Property 'response' does not exist on type 'AxiosResponse<any, any, {}>'.
+src/components/ui/ReportsViewer.tsx(138,12): error TS2353: Object literal may only specify known properties, and 'summary' does not exist in type '(prevState: null) => null'.
+src/components/ui/ReportsViewer.tsx(147,39): error TS2339: Property 'result' does not exist on type 'AxiosResponse<any, any, {}>'.
+src/components/ui/ReportsViewer.tsx(148,26): error TS2339: Property 'result' does not exist on type 'AxiosResponse<any, any, {}>'.
+src/components/ui/ReportsViewer.tsx(149,41): error TS2339: Property 'response' does not exist on type 'AxiosResponse<any, any, {}>'.
+src/components/ui/ReportsViewer.tsx(150,28): error TS2339: Property 'response' does not exist on type 'AxiosResponse<any, any, {}>'.
+src/components/ui/ReportsViewer.tsx(156,21): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/ReportsViewer.tsx(156,53): error TS2339: Property 'message' does not exist on type '{}'.
+src/components/ui/ReportsViewer.tsx(168,30): error TS7031: Binding element 'item' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(168,36): error TS7031: Binding element 'index' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(176,25): error TS7006: Parameter 'col' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(201,34): error TS2339: Property 'summary' does not exist on type 'never'.
+src/components/ui/ReportsViewer.tsx(223,24): error TS2339: Property 'branchSummary' does not exist on type 'never'.
+src/components/ui/ReportsViewer.tsx(226,16): error TS18047: 'summaryData' is possibly 'null'.
+src/components/ui/ReportsViewer.tsx(226,47): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(226,50): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/components/ui/ReportsViewer.tsx(227,46): error TS18047: 'summaryData' is possibly 'null'.
+src/components/ui/ReportsViewer.tsx(227,76): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ui/SuperAdminViewer.tsx(30,36): error TS7031: Binding element 'moduleCode' implicitly has an 'any' type.
+src/components/ui/SuperAdminViewer.tsx(49,21): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/SuperAdminViewer.tsx(49,53): error TS2339: Property 'message' does not exist on type '{}'.
+src/components/ui/SuperAdminViewer.tsx(67,38): error TS2339: Property 'status' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(69,34): error TS2339: Property 'subscription' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(88,29): error TS7006: Parameter 'company' implicitly has an 'any' type.
+src/components/ui/SuperAdminViewer.tsx(101,27): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(107,82): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(108,89): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(109,89): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(110,89): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(111,88): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(112,70): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(117,19): error TS2339: Property 'response' does not exist on type '{}'.
+src/components/ui/SuperAdminViewer.tsx(136,37): error TS2339: Property 'tenant_id' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(136,55): error TS2339: Property 'email' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(138,55): error TS2339: Property 'companyName' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(141,54): error TS2339: Property 'companyName' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(142,52): error TS2339: Property 'email' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(144,53): error TS2339: Property 'status' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(150,32): error TS7031: Binding element 'item' implicitly has an 'any' type.
+src/components/ui/SuperAdminViewer.tsx(228,78): error TS2339: Property 'companyName' does not exist on type 'never'.
+src/components/ui/SuperAdminViewer.tsx(229,82): error TS2339: Property 'subscription' does not exist on type 'never'.

@@ -1,0 +1,23 @@
+app/(panel)/dashboard.tsx(105,46): error TS2345: Argument of type '([label, value]: [any, any], i: number) => { label: any; value: any; color: string; }' is not assignable to parameter of type '(value: unknown, index: number, array: unknown[]) => { label: any; value: any; color: string; }'.
+  Types of parameters '__0' and 'value' are incompatible.
+    Type 'unknown' is not assignable to type '[any, any]'.
+app/(panel)/dashboard.tsx(251,36): error TS2304: Cannot find name 'PieItem'.
+app/(panel)/dashboard.tsx(453,49): error TS18046: 'b' is of type 'unknown'.
+app/(panel)/dashboard.tsx(453,57): error TS18046: 'a' is of type 'unknown'.
+app/(panel)/dashboard.tsx(454,51): error TS18046: 'b' is of type 'unknown'.
+app/(panel)/dashboard.tsx(454,59): error TS18046: 'a' is of type 'unknown'.
+app/(panel)/dashboard.tsx(455,48): error TS18046: 'd' is of type 'unknown'.
+app/(panel)/dashboard.tsx(456,47): error TS18046: 'd' is of type 'unknown'.
+app/(panel)/dashboard.tsx(460,22): error TS18046: 'branchTot' is of type 'unknown'.
+app/(panel)/dashboard.tsx(460,81): error TS2339: Property 'label' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(460,108): error TS2339: Property 'value' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(460,114): error TS18046: 'branchTot' is of type 'unknown'.
+app/(panel)/dashboard.tsx(460,158): error TS2339: Property 'value' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(461,23): error TS18046: 'prodTot' is of type 'unknown'.
+app/(panel)/dashboard.tsx(461,82): error TS2339: Property 'label' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(461,110): error TS2339: Property 'value' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(461,116): error TS18046: 'prodTot' is of type 'unknown'.
+app/(panel)/dashboard.tsx(461,159): error TS2339: Property 'value' does not exist on type '{}'.
+app/(panel)/dashboard.tsx(474,161): error TS2304: Cannot find name 'onRefresh'.
+app/(panel)/dashboard.tsx(547,32): error TS2322: Type 'unknown[]' is not assignable to type 'BarItem[]'.
+  Type 'unknown' is not assignable to type 'BarItem'.
