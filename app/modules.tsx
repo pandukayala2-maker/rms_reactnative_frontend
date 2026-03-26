@@ -34,8 +34,8 @@ type ModuleNode = {
 }
 
 const moduleNodes: ModuleNode[] = [
-  { id: 'admin', moduleKey: 'admin', image: require('../assets/images/module_admin_goal.png'), title: 'Admin', imageScale: 0.85, imageOffsetY: 0 },
-  { id: 'hr', moduleKey: 'hr', image: require('../assets/images/module_hr_goal.png'), title: 'HR', imageScale: 0.85, imageOffsetY: 0 },
+  { id: 'admin', moduleKey: 'admin', image: require('../assets/admin.png'), title: 'Admin', imageScale: 1, imageOffsetY: 0 },
+  { id: 'hr', moduleKey: 'hr', image: require('../assets/hr.png'), title: 'HR', imageScale: 1, imageOffsetY: 0 },
   { id: 'reports', moduleKey: 'reports', image: require('../assets/images/module_reports_goal.png'), title: 'Reports', imageScale: 1, imageOffsetY: 0 },
   { id: 'menu', moduleKey: 'menu', image: require('../assets/images/module_menu_goal.png'), title: 'Menu', imageScale: 1, imageOffsetY: 0 },
   { id: 'inventory', moduleKey: 'inventory', image: require('../assets/images/module_inventory_goal.png'), title: 'Inventory', imageScale: 1, imageOffsetY: 0 },
@@ -52,8 +52,7 @@ function ModuleCard({ node, index, contentWidth, columnsCount, canAccess, openMo
 }) {
   const { width } = useWindowDimensions();
   const disabled = !canAccess(node.moduleKey);
-  const gutter = 30;
-  const itemWidth = (contentWidth - gutter * (columnsCount - 1)) / columnsCount;
+  const itemWidth = Math.floor(contentWidth / columnsCount);
   
   const scale = useSharedValue(1);
 
@@ -155,20 +154,20 @@ export default function ModuleScreen() {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#fff' },
   scrollContent: { 
-    paddingTop: 60,
-    paddingBottom: 80,
-    alignItems: 'center' 
+    flexGrow: 1,
+    justifyContent: 'center',
+    paddingVertical: 40,
+    alignItems: 'center',
   },
   grid: { 
     flexDirection: 'row', 
     flexWrap: 'wrap', 
     justifyContent: 'center',
-    gap: 30,
-    rowGap: 10,
+    overflow: 'hidden',
   },
   cardWrapper: {
-    justifyContent: 'center',
     alignItems: 'center',
+    padding: 16,
   },
   transparentContainer: { 
     alignItems: 'center',
@@ -177,14 +176,13 @@ const styles = StyleSheet.create({
   },
   imageContainer: {
     width: '100%',
-    height: 240,
+    aspectRatio: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    overflow: 'hidden',
   },
   moduleImage: { 
-    width: '90%',
-    height: '90%',
+    width: '80%',
+    height: '80%',
   },
   cardDisabled: { 
     opacity: 0.5,

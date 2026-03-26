@@ -945,7 +945,7 @@ export default function POSTerminal({ isWaiter = false, onBack }: { isWaiter?: b
     const fallback = Math.max(320, estimatedCenterWidth);
     const usable = Math.max(180, (itemsWrapWidth || fallback) - 20);
     const gaps = (gridColumns - 1) * 8;
-    return Math.max(182, Math.min(264, (usable - gaps) / gridColumns));
+    return Math.max(200, Math.min(340, (usable - gaps) / gridColumns));
   }, [estimatedCenterWidth, gridColumns, itemsWrapWidth]);
 
   /* ════════════════ RENDER ════════════════════════════════ */
@@ -2336,47 +2336,43 @@ const styles = StyleSheet.create({
     marginTop: 2,
     minWidth: 0,
   },
-  itemsGrid: { paddingHorizontal: 6, paddingBottom: 110 },
-  itemsGridRow: { gap: 0, justifyContent: 'space-between', marginBottom: 14 },
+  itemsGrid: { paddingHorizontal: 10, paddingBottom: 110 },
+  itemsGridRow: { gap: 12, justifyContent: 'flex-start', marginBottom: 16 },
   noItems: { fontSize: 14, color: '#94a3b8', padding: 40, textAlign: 'center', width: '100%' },
   itemCardWrap: { borderRadius: 16 },
   itemImageFallback: {
     width: '100%',
     height: '100%',
-    backgroundColor: '#f1f5f9',
+    backgroundColor: '#f0faf9',
     alignItems: 'center',
     justifyContent: 'center',
   },
   itemCard: {
-    borderRadius: 16,
-    marginTop: 4,
-    width: 220,
-    minHeight: 290,
+    borderRadius: 18,
+    width: 280,
+    minHeight: 340,
     overflow: 'hidden',
     shadowColor: '#14847c',
-    shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 0.16,
-    shadowRadius: 18,
-    elevation: 5,
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.14,
+    shadowRadius: 16,
+    elevation: 4,
   },
   itemCardBg: {
-    borderTopLeftRadius: 0,
-    borderTopRightRadius: 0,
-    borderBottomLeftRadius: 16,
-    borderBottomRightRadius: 16,
+    borderRadius: 18,
     paddingHorizontal: 0,
-    paddingBottom: 12,
+    paddingBottom: 14,
     paddingTop: 0,
-    minHeight: 290,
+    minHeight: 340,
     alignItems: 'stretch',
     position: 'relative',
   },
   itemImageContainer: {
     width: '100%',
-    height: 160,
-    backgroundColor: '#fff',
-    borderTopLeftRadius: 16,
-    borderTopRightRadius: 16,
+    height: 200,
+    backgroundColor: '#f8fffe',
+    borderTopLeftRadius: 18,
+    borderTopRightRadius: 18,
     overflow: 'hidden',
   },
   itemImage: {
@@ -2396,15 +2392,15 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     width: '100%',
     flex: 1,
-    paddingTop: 8,
-    paddingHorizontal: 12,
-    gap: 2,
+    paddingTop: 10,
+    paddingHorizontal: 14,
+    gap: 3,
   },
   itemTitle: {
-    fontSize: 14,
+    fontSize: 15,
     fontWeight: '700',
     color: '#fff',
-    marginTop: 0,
+    marginTop: 2,
     textAlign: 'center',
   },
   itemPriceWrap: {
@@ -2416,10 +2412,10 @@ const styles = StyleSheet.create({
     color: 'rgba(255,255,255,0.7)',
   },
   itemPriceText: {
-    fontSize: 16,
+    fontSize: 18,
     fontWeight: '800',
     color: '#fff',
-    marginTop: 1,
+    marginTop: 2,
   },
   itemMeta: {
     flexDirection: 'row',
